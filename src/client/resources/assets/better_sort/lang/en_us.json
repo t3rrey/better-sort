@@ -1,0 +1,8 @@
+{
+  "better_sort.button": "Sort: %s",
+  "better_sort.mode.item_id": "ID",
+  "better_sort.mode.item_count": "Count",
+  "better_sort.mode.display_name": "Name",
+  "better_sort.mode.rarity": "Rarity",
+  "better_sort.mode.namespace": "Mod"
+}

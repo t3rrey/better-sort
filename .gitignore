@@ -1,0 +1,100 @@
+# -----------------------------------------------------------------------------
+# Better Sort - verbose .gitignore
+# Java + Gradle + Fabric (Minecraft) project
+# -----------------------------------------------------------------------------
+
+# -----------------------------------------------------------------------------
+# OS junk files
+# -----------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# -----------------------------------------------------------------------------
+# Editor and IDE settings
+# -----------------------------------------------------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.fleet/
+.settings/
+.classpath
+.project
+*.launch
+*.sublime-project
+*.sublime-workspace
+
+# Vim/Neovim swap and backup files
+*.swp
+*.swo
+*~
+
+# -----------------------------------------------------------------------------
+# Build systems and outputs
+# -----------------------------------------------------------------------------
+.gradle/
+build/
+out/
+classes/
+bin/
+target/
+generated/
+
+# Compiled Java artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# -----------------------------------------------------------------------------
+# Fabric/Loom runtime and local Minecraft data
+# -----------------------------------------------------------------------------
+run/
+runs/
+logs/
+crash-reports/
+latest.log
+debug.log
+usercache.json
+usernamecache.json
+saves/
+screenshots/
+resourcepacks/
+shaderpacks/
+
+# -----------------------------------------------------------------------------
+# JVM diagnostics and profiling output
+# -----------------------------------------------------------------------------
+hs_err_pid*
+replay_pid*
+*.hprof
+*.jfr
+*.log
+
+# -----------------------------------------------------------------------------
+# Local environment/tooling files
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+.java-version
+.tool-versions
+.local-jdks/
+.cache/
+tmp/
+temp/
+
+# -----------------------------------------------------------------------------
+# Patch/reject files from merge or manual patching
+# -----------------------------------------------------------------------------
+*.orig
+*.rej

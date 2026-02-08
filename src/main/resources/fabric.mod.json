@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "better_sort",
+	"version": "${version}",
+	"name": "Better Sort",
+	"description": "Client-side chest sorting buttons for vanilla containers.",
+	"authors": [
+		"lachlan"
+	],
+	"contact": {},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.lachlan.bettersort.BetterSortClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "better_sort.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

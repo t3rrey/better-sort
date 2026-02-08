@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "dev.lachlan.bettersort.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"HandledScreenAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
